@@ -85,9 +85,12 @@ local ITEM_CATEGORY_OVERRIDES = {
 FarmCounterValueDB = FarmCounterValueDB or {}
 
 local function NewSession(state)
+    state = state or "auto"
     return {
-        state = state or "auto", -- "auto" (resets on zone change), "running", "stopped"
-        startTime = time(),
+        state = state, -- "auto" (resets on zone change), "running", "stopped"
+        -- Auto sessions start their clock with the first counted loot (see ProcessLootMessage),
+        -- so time before you start farming doesn't lower the gold per hour.
+        startTime = (state ~= "auto") and time() or nil,
         endTime = nil,
         zone = nil,
         data = {},
@@ -1218,6 +1221,7 @@ local function ProcessLootMessage(msg)
 
     if session.state ~= "stopped" then
         session.zone = currentZone
+        session.startTime = session.startTime or time()
         session.lastLootTime = time()
         AddCatch(session.data, session.order, itemKey, itemInfo, amount)
     end

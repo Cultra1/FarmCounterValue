@@ -8,7 +8,7 @@ Compatible with **WoW: Midnight** (Patch **12.1.5**).
 
 - **Automatic Tracking:** Starts tracking the moment you loot fish or profession materials. No extra clicks needed.
 - **Session & History Modes:**
-  - **Session Mode:** Tracks your loot of the current session. Without `/fcv start`, the session automatically resets when you loot in a new zone.
+  - **Session Mode:** Tracks your loot of the current session. Without `/fcv start`, the session automatically resets when you loot in a new zone. Gold per hour is measured from `/fcv start`, or for automatic sessions from your first counted loot.
   - **Previous Sessions:** The last 5 sessions are kept and can be opened from the small dropdown in the top left corner of the window (like the segment selector of a damage meter).
   - **History Mode:** Shows a combined, **global history** of every item you have ever looted with the addon, across all zones.
 - **Rare Loot Sound Alert:** Plays an audible alert when you loot a **Rare (blue)** or **Epic (purple)** quality item.
