@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107, 120105
 ## Title: Farm Counter & Value
 ## Notes: Tracks fishing & profession loot and displays session & global history stats with TSM auction values.
 ## IconTexture: Interface\AddOns\FarmCounterValue\Media\FarmCounterValue_Icon
